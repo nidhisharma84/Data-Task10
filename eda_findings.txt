@@ -1,0 +1,12 @@
+EDA Findings – House Price India Dataset
+
+1. The dataset contains multiple columns describing house characteristics such as living area, number of bedrooms, grade, location-related features, and price.
+2. Initial exploration showed that the Price column is the key target variable for analysis.
+3. Descriptive statistics indicated that house prices vary widely, showing a right-skewed distribution.
+4. Missing value analysis helped identify columns with null values, which were handled appropriately before analysis.
+5. Outliers in the Price column were detected using the Interquartile Range (IQR) method.
+6. Instead of removing outliers, price values beyond the lower and upper bounds were capped to preserve important high-value properties.
+7. Correlation analysis revealed a strong positive relationship between living area and house price.
+8. House grade also showed a strong correlation with price, indicating better quality houses tend to be more expensive.
+9. Some features such as number of schools nearby showed weak correlation with price.
+10. The cleaned dataset is suitable for further analysis and modeling.
